@@ -1,0 +1,30 @@
+﻿@model IEnumerable<SmartTaskPortal.Models.Comment>
+
+<h2>Comments</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">
+        Add Comment
+    </a>
+</p>
+
+<table class="table table-bordered">
+
+    <tr>
+        <th>Task</th>
+        <th>Comment</th>
+        <th>Date</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+
+            <td>@item.TaskItem?.Title</td>
+            <td>@item.Text</td>
+            <td>@item.CreatedDate.ToShortDateString()</td>
+
+        </tr>
+    }
+
+</table>

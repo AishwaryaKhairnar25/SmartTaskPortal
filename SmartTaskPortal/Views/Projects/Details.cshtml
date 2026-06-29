@@ -1,0 +1,58 @@
+﻿@model SmartTaskPortal.Models.Project
+
+@{
+    ViewData["Title"] = "Project Details";
+}
+
+<h2>Project Details</h2>
+
+<div class="card shadow p-4">
+
+    <dl class="row">
+
+        <dt class="col-sm-3">
+            Project Name
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.Name
+        </dd>
+
+        <dt class="col-sm-3">
+            Description
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.Description
+        </dd>
+
+        <dt class="col-sm-3">
+            Start Date
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.StartDate.ToShortDateString()
+        </dd>
+
+        <dt class="col-sm-3">
+            End Date
+        </dt>
+
+        <dd class="col-sm-9">
+            @Model.EndDate.ToShortDateString()
+        </dd>
+
+    </dl>
+
+    <a asp-action="Edit"
+       asp-route-id="@Model.Id"
+       class="btn btn-warning">
+        Edit
+    </a>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Back
+    </a>
+
+</div>

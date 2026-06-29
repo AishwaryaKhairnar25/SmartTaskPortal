@@ -1,0 +1,21 @@
+﻿@model SmartTaskPortal.Models.Team
+
+<h2>Create Team</h2>
+
+<form asp-action="Create" method="post">
+
+    <div class="mb-3">
+        <label>Team Name</label>
+        <input asp-for="TeamName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Description</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-success">
+        Save Team
+    </button>
+
+</form>

@@ -1,0 +1,29 @@
+﻿@model IEnumerable<SmartTaskPortal.Models.Team>
+
+<h2>Teams</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">
+        Add Team
+    </a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Team Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.TeamName</td>
+                <td>@item.Description</td>
+            </tr>
+        }
+    </tbody>
+
+</table>

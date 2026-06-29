@@ -1,0 +1,31 @@
+﻿@model SmartTaskPortal.Models.Project
+
+<h2>Create Project</h2>
+
+<form method="post" action="/Projects/Create">
+
+    <div class="mb-3">
+        <label>Project Name</label>
+        <input type="text" name="Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Description</label>
+        <textarea name="Description" class="form-control"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label>Start Date</label>
+        <input type="date" name="StartDate" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>End Date</label>
+        <input type="date" name="EndDate" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">
+        Save Project
+    </button>
+
+</form>
